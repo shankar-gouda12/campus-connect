@@ -203,6 +203,17 @@ Open **http://localhost:5173** in your browser to use CampusConnect.
 ## Screenshots & Demonstration
 
 > Add your captured screenshots in a `docs/` or `screenshots/` folder and update the links below before final submission.
+## 📸 Dashboard Preview
+
+![CampusConnect Coordinator Dashboard](./path-to-your-image.png)
+
+### Overview
+The **Coordinator Dashboard** serves as the central control panel for **CampusConnect**, providing real-time visibility into campus activities and student participation:
+
+- **Sidebar Navigation:** Seamless switching between **Dashboard**, **Events**, **Students**, and **Registrations**.
+- **Real-Time Metrics:** Live counters pulled directly from MongoDB tracking total events, registered students, total registrations, and upcoming activities.
+- **Event Management:** Quick **+ Create an event** workflow alongside an **Upcoming Events** feed displaying capacity limits, schedules, venues, and direct registration views.
+- **Full-Stack Architecture:** Built on the **MERN Stack** (MongoDB, Express.js, React, Node.js) with an API-driven workspace status indicator.
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134606" src="https://github.com/user-attachments/assets/3511558e-9be9-4063-a8bb-9a146fa71c2b" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134613" src="https://github.com/user-attachments/assets/89130d89-221a-4b71-963a-4e23acde2270" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134617" src="https://github.com/user-attachments/assets/9a0382cc-1c15-429e-82e3-6249c2f711e9" />

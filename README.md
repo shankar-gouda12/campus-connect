@@ -205,8 +205,6 @@ Open **http://localhost:5173** in your browser to use CampusConnect.
 > Add your captured screenshots in a `docs/` or `screenshots/` folder and update the links below before final submission.
 ## 📸 Dashboard Preview
 
-![CampusConnect Coordinator Dashboard](./path-to-your-image.png)
-
 ### Overview
 The **Coordinator Dashboard** serves as the central control panel for **CampusConnect**, providing real-time visibility into campus activities and student participation:
 
@@ -215,9 +213,50 @@ The **Coordinator Dashboard** serves as the central control panel for **CampusCo
 - **Event Management:** Quick **+ Create an event** workflow alongside an **Upcoming Events** feed displaying capacity limits, schedules, venues, and direct registration views.
 - **Full-Stack Architecture:** Built on the **MERN Stack** (MongoDB, Express.js, React, Node.js) with an API-driven workspace status indicator.
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134606" src="https://github.com/user-attachments/assets/3511558e-9be9-4063-a8bb-9a146fa71c2b" />
+
+## 📅 Events Management View
+
+### Overview
+The **Events** view provides coordinators with full CRUD (Create, Read, Update, Delete) capabilities to organize and track campus activities:
+
+- **Search & Filtering:** Real-time search bar to filter events by title, venue, or category, paired with a live result counter (`1 events found`).
+- **Quick Event Creation:** Prominent **+ Add event** button in the top-right header to schedule new workshops, seminars, or campus activities.
+- **Interactive Event Cards:** Displays key metadata at a glance—including category and status badges (`Workshop`, `Upcoming`), event description, date, venue, and live seat availability (`0/75 registered`, `75 seats remaining`).
+- **Administrative Controls:** Direct **View registrations** link alongside inline **Edit** and **Delete** action buttons for managing individual event records.
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134613" src="https://github.com/user-attachments/assets/89130d89-221a-4b71-963a-4e23acde2270" />
+
+## 🎓 Students Directory
+### Overview
+The **Students** view acts as a centralized people directory for managing student profiles eligible for campus event registrations:
+
+- **Search & Lookup:** Instant search bar to filter students by **Name**, **USN** (University Seat Number), or **Email**, accompanied by a live record counter (`0 students`).
+- **Student Onboarding:** Prominent **+ Add student** action button in the top-right corner to register new student records into the MongoDB database.
+- **Structured Profile Table:** Organizes participant data across four core fields—**Student**, **USN**, **Email Address**, and **Department**—with a clear empty-state prompt when no records have been added yet.
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134617" src="https://github.com/user-attachments/assets/9a0382cc-1c15-429e-82e3-6249c2f711e9" />
+
+## 📝 Event Registrations
+
+### Overview
+The **Registrations** view connects student profiles with scheduled campus activities to track event participation across the portal:
+
+- **Quick Enrollment:** Top-right **+ New registration** button allows coordinators to link registered students to active events.
+- **Participation Tracking Table:** Organizes enrollment records across five structured columns—**Student**, **USN**, **Event**, **Registered On**, and **Action**—for easy attendance and capacity management.
+- **Guided Empty State:** Displays a clear prompt (*"No registrations yet — Create a student and an event, then register them here"*) to guide users through the end-to-end workflow.
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134621" src="https://github.com/user-attachments/assets/35aa80e2-f19a-43b5-a184-c438cb817f0b" />
+
+## ➕ Create Event Modal
+
+### Overview
+Clicking **+ Add event** (or **+ Create an event** from the dashboard) opens an interactive modal form that lets coordinators schedule and configure new campus activities without leaving the page:
+
+- **Core Event Details:** Dedicated inputs for **Event title** and a multi-line **Description** to outline session goals and agendas.
+- **Scheduling & Venue:** Built-in **Event date and time** picker alongside a **Venue** field (e.g., *MCA Seminar Hall*).
+- **Capacity & Classification:** Numeric **Capacity** selector to cap participant sign-ups, paired with dropdown menus for **Category** (*Workshop*, etc.) and **Status** (*Upcoming*, etc.).
+- **Form Actions:** Clean **Cancel** and **Create event** buttons that submit the payload directly to the Express/MongoDB backend and update the live events feed.
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 134627" src="https://github.com/user-attachments/assets/4cdc758f-a8a1-40d6-9b62-a7ed22599c75" />
 
 - **Dashboard View:** Live stats cards & upcoming campus events with capacity bars.

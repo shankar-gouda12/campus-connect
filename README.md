@@ -214,10 +214,7 @@ Open **http://localhost:5173** in your browser to use CampusConnect.
 - **Students Directory:** Searchable student table with USN badges and profile creation modal.
 - **Registrations Page:** Student-to-event enrollment with duplicate/capacity guardrails.
 
-*(Replace with your screenshots or video walkthrough link once uploaded)*:
-- Demo Video / Walkthrough: `<Add Loom / Google Drive / YouTube demo link here>`
-
----
+--
 
 ## AI Development Experience (Code0)
 

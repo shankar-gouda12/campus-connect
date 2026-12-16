@@ -203,6 +203,11 @@ Open **http://localhost:5173** in your browser to use CampusConnect.
 ## Screenshots & Demonstration
 
 > Add your captured screenshots in a `docs/` or `screenshots/` folder and update the links below before final submission.
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 134606" src="https://github.com/user-attachments/assets/3511558e-9be9-4063-a8bb-9a146fa71c2b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 134613" src="https://github.com/user-attachments/assets/89130d89-221a-4b71-963a-4e23acde2270" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 134617" src="https://github.com/user-attachments/assets/9a0382cc-1c15-429e-82e3-6249c2f711e9" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 134621" src="https://github.com/user-attachments/assets/35aa80e2-f19a-43b5-a184-c438cb817f0b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 134627" src="https://github.com/user-attachments/assets/4cdc758f-a8a1-40d6-9b62-a7ed22599c75" />
 
 - **Dashboard View:** Live stats cards & upcoming campus events with capacity bars.
 - **Events Page:** Searchable event grid with Create/Edit modal and delete protection.
